@@ -1,0 +1,80 @@
+/* Styles for header */
+header {
+  text-align: center;
+  background-color: #1a1a1a; /* Dark background color */
+  padding: 20px;
+}
+
+header h1 {
+  color: #ff0000; /* Light text color for contrast */
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Styles for main */
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Styles for .intro */
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.intro h2 {
+  color: #000000; /* Light text color for contrast */
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  color: #060606; /* Lighter text color for contrast */
+  line-height: 1.6;
+}
+
+/* Styles for .cta-container */
+.cta-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.cta-container a.button {
+  display: inline-block;
+  background-color: #333; /* Dark button background color */
+  color: #f2f2f2; /* Light text color for contrast */
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-right: 10px;
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.cta-container a.button:hover {
+  background-color: #555; /* Darken the button on hover */
+}
+
+/* Styles for links with decoration attribute */
+[decoration='true'] {
+  text-decoration: underline;
+  color: #007bff; /* Bright link color for contrast */
+  cursor: pointer;
+}
+
+/* Media query for responsive design */
+@media screen and (max-width: 480px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  .intro h2 {
+    font-size: 22px;
+  }
+
+  .cta-container {
+    margin-top: 20px;
+  }
+}

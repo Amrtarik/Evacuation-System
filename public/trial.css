@@ -1,0 +1,103 @@
+* {
+  -webkit-box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background-size: 200% 100% !important;
+  animation: move 10s ease forwards;
+  transform: translate3d(0, 0, 0);
+  background: linear-gradient(45deg, #000000d3 30%, #8b8b8b 70%);
+  height: 100vh;
+}
+
+.power {
+  font-family: Florence;
+  color: #8b8b8b;
+  margin-bottom: 7px;
+  /* font-size: 90%;
+  background-image : linear-gradient(#e18700d2 70%, #dcd7a9 30%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -moz-background-clip: text;
+  -moz-text-fill-color:transparent; */
+}
+
+#notfound .notfound {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.notfound {
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.notfound .notfound-404 {
+  height: 128px;
+  line-height: 153px;
+}
+
+.notfound .notfound-404 h1 {
+  font-family: 'Josefin Sans', sans-serif;
+  color: #222;
+  font-size: 70px;
+  letter-spacing: 10px;
+  margin: 0px;
+  font-weight: 700;
+  text-shadow: 2px 2px 0px #c9c9c9, -2px -2px 0px #c9c9c9;
+}
+
+.notfound .notfound-404 h1 > span {
+  text-shadow: 2px 2px 0px #000000, -2px -2px 0px #535353, 0px 0px 8px #a6a4a3;
+}
+
+.notfound p {
+  font-family: 'Josefin Sans', sans-serif;
+  color: #8b8b8b;
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 0px;
+  margin-bottom: 4px;
+}
+
+.notfound a {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: transparent;
+  color: #c9c9c9;
+  border: 2px solid #c9c9c9;
+  display: inline-block;
+  padding: 10px 25px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  -webkit-transition: 0.2s all;
+  transition: 0.2s all;
+}
+
+.notfound a:hover {
+  color: #ffab00;
+  border-color: #ffab00;
+}
+
+@media only screen and (max-width: 480px) {
+  .notfound .notfound-404 {
+    height: 122px;
+    line-height: 122px;
+  }
+
+  .notfound .notfound-404 h1 {
+    font-size: 122px;
+  }
+}

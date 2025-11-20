@@ -1,0 +1,16 @@
+doctype html
+html
+  head
+    title Evacuation
+    style
+      include index.css
+  body
+    header
+      h1 EVACUATION !
+    main
+      .intro
+        h2 Evacuation Case !!
+        h2 ✅ #{numberOfEvacuation}    ❌ #{lastSeen}
+        p Click the button below to get the last-seen report for the factory employees.
+      .cta-container
+        a.button(href='/lastseen') Last Seen

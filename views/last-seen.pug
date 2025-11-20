@@ -1,0 +1,22 @@
+html
+  head
+    title Last Seen
+    style
+      include last-seen.css
+  body
+    table
+      tr
+        th #
+        th ID
+        th Name
+        th Card Number
+        th Device Name
+        th Time
+      each element, index in rows
+        tr
+          td(class='index')= index + 1
+          td= element.id
+          td= element.name
+          td= element.cardNumber
+          td= element.deviceName
+          td= element.time
